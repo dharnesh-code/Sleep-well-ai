@@ -64,3 +64,11 @@ For production builds:
 npm run build
 npm start
 ```
+
+## Render Deployment
+
+The included `render.yaml` configures a Node web service with a persistent disk for the SQLite database. The paid service and disk may incur charges.
+
+Before deploying, set `APP_USERNAME` and `APP_PASSWORD` as secret environment variables in Render. Set `GEMINI_API_KEY` there as well to enable Gemini features; never commit these values or share them in chat. Production startup fails if the app login credentials are missing.
+
+Production uses one shared login, and all authorized visitors share the same assessment history and knowledge base. Keep the credentials private. `/healthz` is intentionally public for Render's health check and returns only a basic status.
