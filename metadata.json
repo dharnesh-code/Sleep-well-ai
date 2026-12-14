@@ -1,0 +1,6 @@
+{
+  "name": "SleepWell AI",
+  "description": "Intelligent Sleep Analysis Powered by Machine Learning and Retrieval-Augmented Generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
